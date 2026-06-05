@@ -1,0 +1,18 @@
+
+const createLog = require("./logService");
+
+const authToken = 
+"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJNYXBDbGFpbXMiOnsiYXVkIjoiaHR0cDovLzIwLjI0NC41Ni4xNDQvZXZhbHVhdGlvbi1zZXJ2aWNlIiwiZW1haWwiOiJ2ZW5rYXRhc2FpcHJhc2FkdmVtdWxhMTk4OEBnbWFpbC5jb20iLCJleHAiOjE3ODA2MzU4OTksImlhdCI6MTc4MDYzNDk5OSwiaXNzIjoiQWZmb3JkIE1lZGljYWwgVGVjaG5vbG9naWVzIFByaXZhdGUgTGltaXRlZCIsImp0aSI6IjQ4OTI0OWVlLWRhY2QtNGQ5Ny1hOTYzLTM2NWRiNDhjNjk3YyIsImxvY2FsZSI6ImVuLUlOIiwibmFtZSI6InZlbXVsYSB2ZW5rYXRhIHNhaSBwcmFzYWQiLCJzdWIiOiI4OTY3MDZhMS1iYTQwLTQyMDgtODBlZi1jYjZjMjkwYTZkMmMifSwiZW1haWwiOiJ2ZW5rYXRhc2FpcHJhc2FkdmVtdWxhMTk4OEBnbWFpbC5jb20iLCJuYW1lIjoidmVtdWxhIHZlbmthdGEgc2FpIHByYXNhZCIsInJvbGxObyI6IjIzYnExYTA1bjYiLCJhY2Nlc3NDb2RlIjoiUVFkRVl5IiwiY2xpZW50SUQiOiI4OTY3MDZhMS1iYTQwLTQyMDgtODBlZi1jYjZjMjkwYTZkMmMiLCJjbGllbnRTZWNyZXQiOiJWTVBZaEp2YnZid2d5WEpKIn0.tu3OYZIXqHojhDJeWsJSGQyjXmb3q8hyCjfq5O6_FD4";
+async function testMiddleware() {
+  const response = await createLog(
+    "backend",
+    "info",
+    "middleware",
+    "Middleware initialized",
+    authToken
+  );
+
+  console.log(response);
+}
+
+testMiddleware();
